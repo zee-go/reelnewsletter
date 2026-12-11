@@ -1,11 +1,12 @@
 # Reel Archive Index
 
-149 post(s) archived. Auto-generated from `data/reels/*.json`.
+150 post(s) archived. Auto-generated from `data/reels/*.json`.
 
-## AI (23)
+## AI (24)
 
 | Date | Title | Author | Link |
 |---|---|---|---|
+| 2026-12-11 | Claude Skill Generates History Cartoons for $500/Video | God of Prompt | [watch](https://www.instagram.com/p/Dgatx4AHDP7) |
 | 2026-10-28 | Distribution Beats Building in the AI Era | vibecodingiseasy | [watch](https://www.instagram.com/reel/De7wKl7SBOX) |
 | 2026-10-25 | Build Your Own AI Video Editor Free | Michael Quoc Ly | [watch](https://www.instagram.com/reel/De2SEI7JP8r) |
 | 2026-10-25 | 3 Tips to Make Claude Video Edits Unique | softgirlnocode | [watch](https://www.instagram.com/reel/De1xXtICvqs) |
