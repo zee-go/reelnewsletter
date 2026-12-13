@@ -1,11 +1,12 @@
 # Reel Archive Index
 
-150 post(s) archived. Auto-generated from `data/reels/*.json`.
+151 post(s) archived. Auto-generated from `data/reels/*.json`.
 
-## AI (24)
+## AI (25)
 
 | Date | Title | Author | Link |
 |---|---|---|---|
+| 2026-12-13 | AI Christmas Light Tree Video Tutorial | Enrique Beli | [watch](https://www.instagram.com/reel/DgK__luokAd) |
 | 2026-12-11 | Claude Skill Generates History Cartoons for $500/Video | God of Prompt | [watch](https://www.instagram.com/p/Dgatx4AHDP7) |
 | 2026-10-28 | Distribution Beats Building in the AI Era | vibecodingiseasy | [watch](https://www.instagram.com/reel/De7wKl7SBOX) |
 | 2026-10-25 | Build Your Own AI Video Editor Free | Michael Quoc Ly | [watch](https://www.instagram.com/reel/De2SEI7JP8r) |
