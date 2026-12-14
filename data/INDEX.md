@@ -1,11 +1,12 @@
 # Reel Archive Index
 
-151 post(s) archived. Auto-generated from `data/reels/*.json`.
+152 post(s) archived. Auto-generated from `data/reels/*.json`.
 
-## AI (25)
+## AI (26)
 
 | Date | Title | Author | Link |
 |---|---|---|---|
+| 2026-12-13 | Claude AI Ran My Instagram for 1 Month | Omar \| Building with AI | [watch](https://www.instagram.com/reel/DgxxLSChw4Y) |
 | 2026-12-13 | AI Christmas Light Tree Video Tutorial | Enrique Beli | [watch](https://www.instagram.com/reel/DgK__luokAd) |
 | 2026-12-11 | Claude Skill Generates History Cartoons for $500/Video | God of Prompt | [watch](https://www.instagram.com/p/Dgatx4AHDP7) |
 | 2026-10-28 | Distribution Beats Building in the AI Era | vibecodingiseasy | [watch](https://www.instagram.com/reel/De7wKl7SBOX) |
