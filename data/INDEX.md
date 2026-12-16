@@ -1,11 +1,12 @@
 # Reel Archive Index
 
-153 post(s) archived. Auto-generated from `data/reels/*.json`.
+154 post(s) archived. Auto-generated from `data/reels/*.json`.
 
-## AI (27)
+## AI (28)
 
 | Date | Title | Author | Link |
 |---|---|---|---|
+| 2026-12-15 | Stop Building AI Agents — Here's Why | Cooper Simson \| Actionable AI \| Agents \| AI Content | [watch](https://www.instagram.com/p/Df3G5kSmtWg) |
 | 2026-12-14 | 50 Things to Build in Claude Before 2027 | Laura Haleydt | [watch](https://www.instagram.com/p/Dg197EajfqM) |
 | 2026-12-13 | Claude AI Ran My Instagram for 1 Month | Omar \| Building with AI | [watch](https://www.instagram.com/reel/DgxxLSChw4Y) |
 | 2026-12-13 | AI Christmas Light Tree Video Tutorial | Enrique Beli | [watch](https://www.instagram.com/reel/DgK__luokAd) |
