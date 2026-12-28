@@ -1,11 +1,12 @@
 # Reel Archive Index
 
-155 post(s) archived. Auto-generated from `data/reels/*.json`.
+156 post(s) archived. Auto-generated from `data/reels/*.json`.
 
-## AI (29)
+## AI (30)
 
 | Date | Title | Author | Link |
 |---|---|---|---|
+| 2026-12-28 | Claude Generates History Cartoons With One Skill | Madiyar Begenov \| AI & Marketing \| Shanghai 🇨🇳 | [watch](https://www.instagram.com/p/DgzyWOQjTqE) |
 | 2026-12-25 | ChatGPT Astra 6.3 Builds YouTube Channels | Razvan Paraschiv | [watch](https://www.instagram.com/p/DhVoI8wFqvq) |
 | 2026-12-15 | Stop Building AI Agents — Here's Why | Cooper Simson \| Actionable AI \| Agents \| AI Content | [watch](https://www.instagram.com/p/Df3G5kSmtWg) |
 | 2026-12-14 | 50 Things to Build in Claude Before 2027 | Laura Haleydt | [watch](https://www.instagram.com/p/Dg197EajfqM) |
